@@ -1,6 +1,6 @@
 # HireFlow | UI/UX Design
 
-A mobile recruitment experience designed in Figma by **Fahad Javaid, Muhammad Sohaib, and Muhammad Numan Asghar** for Applied Human-Computer Interaction (AHCI). HireFlow explores a unified workflow for job seekers, HR professionals and platform administrators, including human-reviewed AI-assisted candidate shortlisting and resume assistance.
+A mobile recruitment experience designed in Figma by **Fahad Javaid, [Muhammad Sohaib](https://github.com/muhammadsohaib902), and Muhammad Numan Asghar** for Applied Human-Computer Interaction (AHCI). HireFlow explores a unified workflow for job seekers, HR professionals and platform administrators, including human-reviewed AI-assisted candidate shortlisting and resume assistance.
 
 **Original Figma design:** [Hire Flow Project](https://www.figma.com/design/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-1&p=f&t=aoTgVoCgFibBXz71-0)
 
