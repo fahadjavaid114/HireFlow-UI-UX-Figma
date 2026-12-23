@@ -1,0 +1,10 @@
+task_id,task,completed,participants
+T1,Login and onboarding,5,5
+T2,Sign up flow,5,5
+T3,Browse job listings,5,5
+T4,Open job details,4,5
+T5,Apply for job,3,5
+T6,My Applications status,4,5
+T7,Post a job (HR),3,5
+T8,HR dashboard metrics,5,5
+T9,AI shortlisting screen,2,5
