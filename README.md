@@ -2,6 +2,8 @@
 
 A mobile recruitment experience designed in Figma by **Fahad Javaid, Muhammad Sohaib, and Muhammad Numan Asghar** for Applied Human-Computer Interaction (AHCI). HireFlow explores a unified workflow for job seekers, HR professionals and platform administrators, including human-reviewed AI-assisted candidate shortlisting and resume assistance.
 
+**Original Figma design:** [Hire Flow Project](https://www.figma.com/design/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-1&p=f&t=aoTgVoCgFibBXz71-0)
+
 ![HireFlow documented color palette](assets/palette.svg)
 
 ## Project overview
@@ -44,4 +46,4 @@ The script checks relative links, documented palette values, three selected cont
 
 ## Scope
 
-This repository presents a **UI/UX design case study**, not a functioning mobile app. The original Figma file's public availability could not be verified, so the link and raw design exports are omitted. There is no recruitment backend, operational resume-generation or shortlisting model, deployed app, or real user/resume/application data in the repository. The original team reports and participant-level study records remain private.
+This repository presents a **UI/UX design case study**, not a functioning mobile app. The original design link was supplied by the project author. Rendering could not be independently verified in the browser because WebGL was unavailable; the repository does not contain raw design exports. There is no recruitment backend, operational resume-generation or shortlisting model, deployed app, or real user/resume/application data in the repository. The original team reports and participant-level study records remain private.
