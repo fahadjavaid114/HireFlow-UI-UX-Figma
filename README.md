@@ -1,8 +1,8 @@
 # HireFlow | UI/UX Design
 
-A mobile recruitment experience designed in Figma by **Fahad Javaid, [Muhammad Sohaib](https://github.com/muhammadsohaib902), and Muhammad Numan Asghar** for Applied Human-Computer Interaction (AHCI). HireFlow explores a unified workflow for job seekers, HR professionals and platform administrators, including human-reviewed AI-assisted candidate shortlisting and resume assistance.
+**Live demo:** [https://www.figma.com/proto/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-107&p=f&t=HZfp0PyKA4YU9PGP-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A107](https://www.figma.com/proto/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-107&p=f&t=HZfp0PyKA4YU9PGP-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A107)
 
-**Interactive Figma prototype:** [Explore HireFlow](https://www.figma.com/proto/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-107&p=f&t=HZfp0PyKA4YU9PGP-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=0%3A107)
+A mobile recruitment experience designed in Figma by **Fahad Javaid, [Muhammad Sohaib](https://github.com/muhammadsohaib902), and Muhammad Numan Asghar** for Applied Human-Computer Interaction (AHCI). HireFlow explores a unified workflow for job seekers, HR professionals and platform administrators, including human-reviewed AI-assisted candidate shortlisting and resume assistance.
 
 **Original Figma design:** [Hire Flow Project](https://www.figma.com/design/EB7dTdn7R73ZOw5Mvc0ola/Hire-Flow-Project?node-id=0-1&p=f&t=aoTgVoCgFibBXz71-0)
 
@@ -34,9 +34,16 @@ The reported study found that login, registration, job browsing and HR metrics w
 | [Handoff](design/handoff.md) | Completed design phases, gaps and future work |
 | [Provenance](design/provenance.md) | Team contributions, public artifact scope and original design excerpts |
 
-## View and validate
+## Local run setup
 
-Browse the Markdown and Mermaid flow diagrams directly on GitHub. The SVG palette exhibit is an original documentation schematic based on the reported color values. It is not a Figma screenshot.
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/HireFlow-UI-UX-Figma.git
+cd HireFlow-UI-UX-Figma
+```
+
+There is no executable mobile application to install. Open the Figma prototype above in a browser, or inspect the local design documentation and diagrams after cloning. Browse the Markdown and Mermaid flow diagrams directly on GitHub. The SVG palette exhibit is an original documentation schematic based on the reported color values. It is not a Figma screenshot.
 
 For a local check, use Python 3.9+:
 
